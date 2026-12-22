@@ -1,0 +1,14 @@
+{
+  "note": "A written example of a VCN inventory, not an export from a tenancy.",
+  "vcn_cidr": "10.20.0.0/16",
+  "as_of": "2026-12-23",
+  "subnets": [
+    {"name": "web", "cidr": "10.20.1.0/24", "used_ips": 210, "monthly_growth_ips": 6},
+    {"name": "app", "cidr": "10.20.2.0/24", "used_ips": 120, "monthly_growth_ips": 4},
+    {"name": "db", "cidr": "10.20.3.0/24", "used_ips": 40, "monthly_growth_ips": 1},
+    {"name": "oke-nodes", "cidr": "10.20.4.0/22", "used_ips": 780, "monthly_growth_ips": 45},
+    {"name": "legacy", "cidr": "10.20.4.128/25", "used_ips": 60, "monthly_growth_ips": 0},
+    {"name": "mgmt", "cidr": "10.20.8.0/24", "used_ips": 30, "monthly_growth_ips": 0},
+    {"name": "shared-dr", "cidr": "10.99.0.0/24", "used_ips": 12, "monthly_growth_ips": 0}
+  ]
+}
